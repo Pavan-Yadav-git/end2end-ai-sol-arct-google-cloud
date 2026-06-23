@@ -2,7 +2,7 @@
 
 ## Building a Secure, Scalable, Governed, and Production-Ready AI Ecosystem on Google Cloud
 
-![Enterprise AI Platform Architecture](images/gcp-enterprise-ai-platform.png)
+![Enterprise AI Platform Architecture](ai-sol-gcp.png)
 
 ---
 
